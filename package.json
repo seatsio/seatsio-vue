@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@babel/core": "7.29.16",
-    "@babel/preset-env": "7.29.7",
+    "@babel/preset-env": "7.29.14",
     "@rollup/plugin-babel": "7.2.0",
     "@rollup/plugin-commonjs": "29.0.3",
     "@rollup/plugin-node-resolve": "16.0.3",
